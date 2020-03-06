@@ -1,1 +1,1 @@
-Welcome to the fuyuko-docs wiki!
+Welcome wiki!
